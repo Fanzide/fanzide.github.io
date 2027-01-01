@@ -163,7 +163,7 @@ git push origin main
 first_name: Zide
 last_name: Fan
 description: >
-  Professor at the Aerospace Information Research Institute...
+  Research Professor at the Aerospace Information Research Institute...
 ```
 
 ### 修改联系方式
