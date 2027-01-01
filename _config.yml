@@ -308,7 +308,7 @@ display_categories: ["external-services"]
 
 scholar:
   last_name: [Fan]
-  first_name: [Zide, Z., Zide*]
+  first_name: [Zide, Z.]
 
   style: apa
   locale: en
