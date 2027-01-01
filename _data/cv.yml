@@ -1,10 +1,10 @@
 cv:
   name: Zide Fan
-  label: Associate Professor
+  label: Professor
   email: fanzd@aircas.ac.cn
   location: Beijing, China
   image: ""
-  summary: Associate Professor and Master's Supervisor at the Aerospace Information Research Institute, CAS. Research interests include aerospace big data intelligent processing, intelligent modeling and simulation.
+  summary: Professor and Master's Supervisor at the Aerospace Information Research Institute, CAS. Research interests include aerospace big data intelligent processing, intelligent modeling and simulation.
 
   social_networks:
     - network: Google Scholar
@@ -50,14 +50,23 @@ cv:
 
     Experience:
       - company: Aerospace Information Research Institute, CAS
-        position: Associate Professor / Deputy Director, Dept. 2
+        position: Professor / Deputy Director, Dept. 2
         location: Beijing, China
-        start_date: 2021
+        start_date: 2027
         end_date: present
         summary: Leading research in simulation and training technologies. Supervising master's students. Serving as PI and chief designer for multiple major national projects.
         highlights:
-          - Led 20+ research projects
-          - Published 30+ SCI papers, 3 monographs, 60+ patents
+          - Promoted to Professor (研究员) in January 2027
+
+      - company: Aerospace Information Research Institute, CAS
+        position: Associate Professor / Deputy Director, Dept. 2
+        location: Beijing, China
+        start_date: 2021
+        end_date: 2026
+        summary: Research in simulation and training technologies; supervised master's students; served as PI and chief designer for multiple major national projects.
+        highlights:
+          - Led 30+ research projects
+          - Published 40+ SCI papers, 3 monographs, 60+ patents
           - CAS AIR Future Star Talent Program (2022)
 
       - company: Aerospace Information Research Institute, CAS

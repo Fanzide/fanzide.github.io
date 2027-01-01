@@ -19,7 +19,7 @@ nav_order: 4
 
 ## Prospective Students
 
-The research group welcomes 2 master's students for the 2026 intake.
+The research group welcomes 2 master's students for the 2027 intake.
 
 **Admissions:**
 - **Major:** Signal and Information Processing (081002)

@@ -26,11 +26,11 @@ latest_posts:
   limit: 3
 ---
 
-Zide Fan is an **Professor** and **Master's Supervisor** at the [Aerospace Information Research Institute (AIR)](https://english.aircas.cas.cn/), Chinese Academy of Sciences (CAS). He also serves as the **Deputy Director** of the Second Department at AIR.
+Zide Fan is a **Professor** and **Master's Supervisor** at the [Aerospace Information Research Institute (AIR)](https://english.aircas.cas.cn/), Chinese Academy of Sciences (CAS). He also serves as the **Deputy Director** of the Second Department at AIR.
 
 His research interests include **aerospace big data intelligent processing**, **intelligent modeling and simulation**, **remote sensing image understanding**, and **trajectory prediction**. Over the past five years, he has led more than 30 research projects, including the CAS Strategic Priority A-class Program, National Natural Science Foundation of China, and several major national defense programs. He has published 40+ papers, authored 3 monographs, and holds 60+ granted invention patents.
 
-**Prospective Students:** The research group welcomes 2 master's students for the 2026 intake. Students with backgrounds in AI, AI4S, Agent are encouraged to apply. Strong programming skills are preferred. Please contact [fanzd@aircas.ac.cn](mailto:fanzd@aircas.ac.cn).
+**Prospective Students:** The research group welcomes 2 master's students for the 2027 intake. Students with backgrounds in AI, AI4S, Agent are encouraged to apply. Strong programming skills are preferred. Please contact [fanzd@aircas.ac.cn](mailto:fanzd@aircas.ac.cn).
 
 ---
 

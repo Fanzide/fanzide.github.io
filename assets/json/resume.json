@@ -1,10 +1,10 @@
 {
   "basics": {
     "name": "Zide Fan",
-    "label": "Associate Professor",
+    "label": "Professor",
     "email": "fanzd@aircas.ac.cn",
     "image": "",
-    "summary": "Associate Professor and Master's Supervisor at the Aerospace Information Research Institute, Chinese Academy of Sciences. Deputy Director of the Second Department. Research interests include aerospace big data intelligent processing, intelligent modeling and simulation, remote sensing image understanding, and trajectory prediction.",
+    "summary": "Professor and Master's Supervisor at the Aerospace Information Research Institute, Chinese Academy of Sciences. Deputy Director of the Second Department. Research interests include aerospace big data intelligent processing, intelligent modeling and simulation, remote sensing image understanding, and trajectory prediction.",
     "location": {
       "address": "Office 621, Kedian Building",
       "postalCode": "100019",
@@ -26,14 +26,25 @@
   "work": [
     {
       "company": "Aerospace Information Research Institute, Chinese Academy of Sciences",
-      "position": "Associate Professor / Deputy Director, Dept. 2",
+      "position": "Professor / Deputy Director, Dept. 2",
       "location": "Beijing, China",
-      "startDate": "2021-01-01",
+      "startDate": "2027-01-01",
       "endDate": "",
       "summary": "Leading research in simulation and training technologies. Supervising master's students in Signal and Information Processing. Serving as principal investigator and chief designer for multiple major national projects.",
       "highlights": [
-        "Led 20+ research projects including CAS Strategic Priority A-class Program",
-        "Published 30+ SCI papers, 3 monographs, 30+ granted patents",
+        "Promoted to Professor (研究员) in January 2027"
+      ]
+    },
+    {
+      "company": "Aerospace Information Research Institute, Chinese Academy of Sciences",
+      "position": "Associate Professor / Deputy Director, Dept. 2",
+      "location": "Beijing, China",
+      "startDate": "2021-01-01",
+      "endDate": "2026-12-31",
+      "summary": "Led research in simulation and training technologies; supervised master's students in Signal and Information Processing; served as principal investigator and chief designer for multiple major national projects.",
+      "highlights": [
+        "Led 30+ research projects including CAS Strategic Priority A-class Program",
+        "Published 40+ SCI papers, 3 monographs, 60+ granted patents",
         "Selected for CAS AIR 'Future Star' Talent Program (2022)"
       ]
     },
